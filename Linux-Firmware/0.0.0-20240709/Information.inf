@@ -12,3 +12,5 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
 STRIPPING
     enabled: false
+KERNELDEPENDENCIES
+    CONFIG_FW_LOADER
